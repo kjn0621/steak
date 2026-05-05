@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>預約訂位 - 龍厚牛排館</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#178ecf",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111b21",
+                        "gold": "#D4AF37",
+                        "navy": "#1A2530",
+                        "muted": "#A3B5C0",
+                        "alabaster": "#FAFAFA"
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Newsreader", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "md": "0.375rem"
+                    },
+                    boxShadow: {
+                        'soft': '0 8px 30px rgba(26, 37, 48, 0.08)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Newsreader', serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-backdrop {
+            background-color: rgba(26, 37, 48, 0.6);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-background-light min-h-screen relative overflow-hidden antialiased">
+<!-- Simulated background content to demonstrate overlay -->
+<div class="absolute inset-0 p-8 z-0">
+<h1 class="text-4xl text-navy font-semibold mb-4">背景頁面</h1>
+<p class="text-muted max-w-2xl">這是用於展示模糊背景遮罩覆蓋在主頁面內容上的示例內容。</p>
+<div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="h-64 bg-gray-200 rounded-md" data-alt="A brightly lit modern restaurant interior with elegant wooden tables and sophisticated lighting, embodying a high-end dining atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJ75wkvDX1fg5a6mRVyFDS5_YgG7e4tBoaZ4eXPUhSdFASGslh-EXXatrQ16uIxqkUq9Q1JQTdkOKEe7cAP-mrUChIR21XomrFZ9c_rEAzBk2mJhUd9B-T1bsCcCapojY9NdOtpcMQsDNqsWAABhL9yzAX6sgP6dbpW4kLGJ_xSo_aC3uGyQFw_yZ4nzCZkM2mJY-Xz_Nwg2xfxIfX-doyRfxKW9qF0UQktybhDQyef3MkwMnm1Le-lDt6CisbBTUWtmElyVxxLCWt'); background-size: cover; background-position: center;"></div>
+</div>
+</div>
+<!-- Modal Backdrop -->
+<div aria-labelledby="modal-title" aria-modal="true" class="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-backdrop transition-opacity" role="dialog">
+<!-- Modal Panel -->
+<div class="relative w-full sm:max-w-[600px] bg-white rounded-t-2xl sm:rounded-md shadow-soft transform transition-all sm:my-8 overflow-hidden flex flex-col max-h-[921px]">
+<!-- Header -->
+<div class="px-6 py-5 sm:px-10 sm:py-8 border-b border-gray-100 flex items-center justify-between shrink-0">
+<h2 class="text-2xl sm:text-3xl font-semibold text-navy tracking-tight" id="modal-title">預約訂位</h2>
+<button aria-label="關閉視窗" class="text-muted hover:text-navy transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-full p-1" type="button">
+<span class="material-symbols-outlined text-[28px]" data-icon="close">close</span>
+</button>
+</div>
+<!-- Body -->
+<div class="px-6 py-6 sm:px-10 sm:py-8 overflow-y-auto">
+<form class="space-y-6">
+<!-- Date Input -->
+<div>
+<label class="block text-base font-medium text-navy pb-2" for="date">日期</label>
+<div class="relative rounded-md shadow-sm">
+<input class="block w-full rounded-md border-muted/50 py-3 pl-4 pr-10 text-navy focus:border-primary focus:ring-primary sm:text-lg transition-colors h-14" id="date" name="date" placeholder="MM/DD/YYYY" type="date"/>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+<span class="material-symbols-outlined text-muted" data-icon="calendar_today">calendar_today</span>
+</div>
+</div>
+</div>
+<!-- Time Input -->
+<div>
+<label class="block text-base font-medium text-navy pb-2" for="time">時間</label>
+<div class="relative rounded-md shadow-sm">
+<select class="block w-full rounded-md border-muted/50 py-3 pl-4 pr-10 text-navy focus:border-primary focus:ring-primary sm:text-lg appearance-none bg-white h-14" id="time" name="time">
+<option disabled="" selected="" value="">選擇時間</option>
+<option value="11:00">11:00 AM</option>
+<option value="11:30">11:30 AM</option>
+<option value="12:00">12:00 PM</option>
+<option value="12:30">12:30 PM</option>
+<option value="13:00">1:00 PM</option>
+<option value="18:00">6:00 PM</option>
+<option value="18:30">6:30 PM</option>
+<option value="19:00">7:00 PM</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+<span class="material-symbols-outlined text-muted" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Party Size Stepper -->
+<div>
+<label class="block text-base font-medium text-navy pb-2">用餐人數</label>
+<div class="flex items-center w-full sm:w-48 h-14 border border-muted/50 rounded-md overflow-hidden bg-white">
+<button aria-label="減少人數" class="w-14 h-full flex items-center justify-center text-navy hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary transition-colors border-r border-muted/50" type="button">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<input aria-label="目前人數" class="flex-1 h-full text-center border-none focus:ring-0 text-lg text-navy font-medium bg-transparent cursor-default" readonly="" type="text" value="2"/>
+<button aria-label="增加人數" class="w-14 h-full flex items-center justify-center text-navy hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary transition-colors border-l border-muted/50" type="button">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</form>
+</div>
+<!-- Footer -->
+<div class="px-6 py-5 sm:px-10 sm:py-6 bg-white border-t border-gray-100 shrink-0">
+<!-- Example of Empty/Disabled state: add opacity-50 and cursor-not-allowed classes -->
+<button class="w-full bg-primary text-white text-lg font-medium tracking-wide uppercase py-4 px-6 rounded-md shadow-sm hover:bg-[#1374a8] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-all flex justify-center items-center h-14" type="button">確認預約訂位</button>
+</div>
+</div>
+</div>
+</body></html>

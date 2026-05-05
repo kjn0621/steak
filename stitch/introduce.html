@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Craft - Long Hou Steakhouse Dream Mall</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config based on Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5A7B8C",       // Morandi Blue
+                        "background-light": "#FAFAFA", // Alabaster
+                        "background-dark": "#111b21",
+                        "surface": "#FFFFFF",       // Crisp White
+                        "text-main": "#1A2530",     // Deep Navy
+                        "muted": "#A3B5C0",         // Soft Blue-Grey
+                        "accent": "#D4AF37",        // Brushed Gold
+                    },
+                    fontFamily: {
+                        "heading": ["'Cormorant Garamond'", "serif"],
+                        "body": ["'Jost'", "sans-serif"],
+                        "display": ["Newsreader", "serif"] // From shared config
+                    },
+                    borderRadius: {
+                        "DEFAULT": "4px",
+                        "lg": "8px",
+                        "xl": "12px",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "soft": "0 8px 30px rgba(26, 37, 48, 0.08)"
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light font-body text-text-main antialiased selection:bg-accent selection:text-white min-h-screen flex flex-col">
+<!-- Explicitly Excluding Shared Nav based on relevance test/focused view rules (though technically this is a section, we'll omit full nav to focus on the requested screen content) -->
+<main class="flex-grow">
+<!-- Craft & Signature Section -->
+<section class="py-[120px] px-6 lg:px-12 max-w-[1440px] mx-auto overflow-hidden relative" id="craft">
+<!-- Section Header -->
+<div class="text-center mb-[80px]">
+<span class="text-accent text-[14px] uppercase tracking-[1.5px] font-medium block mb-4">品牌工藝</span>
+<h2 class="font-heading text-[32px] md:text-[48px] text-text-main leading-tight mb-6">極致熟成，細節入魂</h2>
+<p class="max-w-[720px] mx-auto text-muted text-[16px] leading-[1.6]">探索瀧厚炙燒熟成牛排夢時代旗艦店的精緻工法與招牌美味。</p>
+</div>
+<div class="flex flex-col gap-[64px] lg:gap-[120px]">
+<!-- Block 1: 45-Day Wet-Aged Steaks (Text Left, Image Right) -->
+<div class="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-24 group">
+<!-- Text Content -->
+<div class="w-full lg:w-1/2 flex flex-col gap-6">
+<div class="flex items-center gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-accent text-[24px]" data-icon="schedule">schedule</span>
+<h3 class="font-heading text-[32px] text-text-main">45天濕式熟成牛排</h3>
+</div>
+<p class="text-text-main text-[16px] leading-[1.6] opacity-80">經歷 45 天嚴格精控的濕式熟成工法，讓牛肉的天然酵素自然轉化，造就如奶油般滑順的質地與濃郁肉香，呈現頂級食材的原始風味。</p>
+<div class="mt-4">
+<a class="inline-flex items-center gap-2 text-primary font-medium text-[15px] uppercase tracking-[1.5px] hover:text-text-main transition-colors duration-300" href="#">探索經典主餐 <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+<!-- Image -->
+<div class="w-full lg:w-1/2 relative h-[400px] lg:h-[500px] rounded rounded-DEFAULT shadow-soft overflow-hidden group-hover:shadow-lg transition-shadow duration-500">
+<!-- Parallax effect container -->
+<div class="absolute inset-[-10%] w-[120%] h-[120%] bg-cover bg-center transition-transform duration-1000 ease-out group-hover:scale-105" data-alt="A close-up, high-end culinary photograph of a thick, premium raw steak resting on a rustic wooden cutting board, showcasing rich marbling. The setting is a sophisticated modern steakhouse kitchen with moody, dramatic lighting focusing on the meat. The background is softly blurred with deep Morandi blue and alabaster white tones, hinting at professional kitchen tools. The overall aesthetic is elegant, luxurious, and pristine." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7o6BccM7UaRElojeOGQadKSpshKHMkZiIwNWOT-7HsTuk-SniytryVT4xUfCDwPWKgJz01bAyh3OkpxCPh5wzhcfhsz_H5dEbZhaxnnQPRFZa91OZCfj8EZvHh15F7FWHwabs91mmxGfXgKWOG5DsHTNfcOZtHW4MYB-7NRPNkJHC9yG96Bgc7Vr6bWtHuMeLdCvnWDztMrAXp_rHVPIsqqiywNGWgAyVTOeVZ47iVt7LflRvttIfgnlx4Rb3kINsgNsjskxiuVNJ');">
+</div>
+</div>
+</div>
+<!-- Block 2: Signature Beef Borscht Bar (Image Left, Text Right) -->
+<div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 group">
+<!-- Image -->
+<div class="w-full lg:w-1/2 relative h-[400px] lg:h-[500px] rounded rounded-DEFAULT shadow-soft overflow-hidden group-hover:shadow-lg transition-shadow duration-500 order-2 lg:order-1">
+<!-- Parallax effect container -->
+<div class="absolute inset-[-10%] w-[120%] h-[120%] bg-cover bg-center transition-transform duration-1000 ease-out group-hover:scale-105" data-alt="A beautifully styled bowl of rich, hearty beef borscht with fresh herbs garnishing the top, sitting on an elegant white marble counter. The lighting is warm and inviting, highlighting the deep red hues of the soup against a clean, modern alabaster background. Subtle brushed gold dining utensils are partially visible beside the bowl. The mood is comforting yet distinctly upscale and refined." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWlPXy4QyU4KMGmQf1hEueH3HhXK-2-wgwwWTpslhSaXsuYSn3EVkNUmFeBTvGcDDeEopg2-JaUTQO8-TZOaqcrN-0PX2FxSDa2q5j6oHcvyWGb6I9cEW8DiljWrYREStRPa1S1yaUiGXS2C3KnzMnOhuCN6ROy0KGAEGKtwhDUIfBQm9QTJzTZfKAoJGSxCXKMdaLbbfxci4twwPj8xhSiCKne5wRJOA8hjFlpZ9j8wP31sKpiIAdCB4gNmLC0spgoEqSfcxguRen');">
+</div>
+</div>
+<!-- Text Content -->
+<div class="w-full lg:w-1/2 flex flex-col gap-6 order-1 lg:order-2">
+<div class="flex items-center gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-accent text-[24px]" data-icon="soup_kitchen">soup_kitchen</span>
+<h3 class="font-heading text-[32px] text-text-main">招牌牛肉羅宋湯自助吧</h3>
+</div>
+<p class="text-text-main text-[16px] leading-[1.6] opacity-80">品嚐排餐之餘，更能無限享用遠近馳名的招牌牛肉羅宋湯。選用優質牛肉邊角肉與大量新鮮蔬菜熬煮數小時，湯頭濃郁鮮甜，是品嚐主餐前最暖心的序曲。</p>
+<div class="mt-4">
+<a class="inline-flex items-center gap-2 text-primary font-medium text-[15px] uppercase tracking-[1.5px] hover:text-text-main transition-colors duration-300" href="#">查看完整菜單 <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

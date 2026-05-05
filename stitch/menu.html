@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>龍厚牛排館 - 菜單藝廊</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#178ecf",
+          "background-light": "#f6f7f8",
+          "background-dark": "#111b21",
+        },
+        fontFamily: {
+          "display": ["Newsreader", "serif"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="font-display bg-background-light text-background-dark antialiased min-h-screen flex flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f3f4] px-10 py-3 bg-white">
+<div class="flex items-center gap-4 text-[#111518]">
+<div class="size-4">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-[#111518] text-lg font-bold leading-tight tracking-[-0.015em]">Long Hou Steakhouse</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111518] text-sm font-medium leading-normal" href="#">品牌工藝</a>
+<a class="text-[#111518] text-sm font-medium leading-normal" href="#">菜單</a>
+<a class="text-[#111518] text-sm font-medium leading-normal" href="#">門市資訊</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#178fcf] text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">立即訂位</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 py-16 lg:py-24">
+<div class="flex flex-col items-center mb-16">
+<h1 class="text-4xl lg:text-[40px] font-bold text-background-dark mb-4">招牌排餐</h1>
+<div class="w-16 h-1 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5] cursor-pointer shadow-md hover:shadow-xl transition-shadow duration-300">
+<div class="absolute inset-0 bg-background-dark">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A top-down, high-resolution food photography shot of a perfectly seared 45-day wet-aged Chateaubriand steak resting on a rustic slate board. The setting is a bright, modern bistro table with crisp white linens, illuminated by natural, soft daylight streaming from a nearby window. The mood is elegant and appetizing, designed to fit a light-mode web aesthetic with clean backgrounds. Subtle accents of bright blue from a water glass in the softly blurred background tie into the brand's modern color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo20ls9vQWFh0OVKtO35eSpnwFEYogF_Jal-shY18u6Y5NWZey38qeRA-Uw4PbdVD1vkS1GkCN2PivSyPYqyEHlLAT58pIY6X5wjv8Ml_Jn1AhuwMIToNeTJSw_9oFjfQ3niqt62TLC_n-t6OmebJVPpTfFPxAw7XSk52dcStTCmG3IJiN--sxg9Y75CA7i2ogP01qzWhmtiowhh13n7elqmONKg6NJhpGvVaBCJq_Vvj68Z2ODIA3CSSc16u1_8bK4R3r_2V5vbvK"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+<h3 class="text-white text-2xl font-bold leading-tight mb-2">45 天濕式熟成夏多布里昂牛排</h3>
+<p class="text-primary text-sm font-bold tracking-wider uppercase">16 oz | NT$ 2,400</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5] cursor-pointer shadow-md hover:shadow-xl transition-shadow duration-300">
+<div class="absolute inset-0 bg-background-dark">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up, highly detailed shot of a thick, bone-in Ribeye steak fresh off the grill, displaying beautiful cross-hatch grill marks and a glistening surface. The steak sits on a pristine white ceramic plate in a sophisticated, airy restaurant environment. High-key, diffused lighting enhances the rich textures of the meat and creates a fresh, premium light-mode visual style. A small sprig of fresh rosemary and a dash of coarse sea salt add texture, while the overall composition maintains a clean, minimalist elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Vd9PxWaeQH1SlRnqUoxRTFdqGnAMvsXceWv2drtNE1M0pQHdbC-P3jiM9uQm05u233UUZAxGlENjM7b7VmMWv5-L_U2Cb4ui72yMkxbINcvb7XTZHDhQsnD9xK5yOX6NAAPzfSUVHfCIvAjDS9a-AJmUAq0JYyU1OKgUNBvfrv_NFP_znP4mDIaraaRa_o7RtpUY9DB9fb8gmEiX8lORzjpUTi0RcV81QWx08XV4DL9BQALnicIUla5gKn5YJ9u-zkSU-C5cS3y2"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+<h3 class="text-white text-2xl font-bold leading-tight mb-2">戰斧肋眼牛排</h3>
+<p class="text-primary text-sm font-bold tracking-wider uppercase">20 oz | NT$ 2,800</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5] cursor-pointer shadow-md hover:shadow-xl transition-shadow duration-300">
+<div class="absolute inset-0 bg-background-dark">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An appetizing, professional culinary photograph featuring a sliced Striploin steak, revealing a perfect medium-rare pink center. The presentation is modern and clean, placed on a smooth, light-grey stone platter that complements a bright, sophisticated light-mode UI design. Soft, directional studio lighting highlights the juiciness of the cut and casts gentle, flattering shadows. The atmosphere feels upscale yet accessible, with a hint of vibrant primary blue in the blurred background elements to ensure brand consistency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLEQlHaen_k-Pnjbu3Sh6GNsSscy-PWcU84soWT72pyp17enBTjxV6zpeUQtOg2Pi8KAQbF4PbBdOGAp9t_lHjKRtPxcP4AwE9g2nE-hHrZcfghSeIlsPgpn-SZvNsU9QOKnrNgQKi8eJVzOAIOJCpeMDE7SglgKs8g6DvVyJjmWx9yf16aHEeZYbuQZjVMMbQHPradRi59oYIJILZ3uCe-W0YWr7YRfazPuBGhERblKOI0HLcFPVJnYV4MaMJRiVYOUGCedlHiWis"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+<h3 class="text-white text-2xl font-bold leading-tight mb-2">招牌紐約客牛排</h3>
+<p class="text-primary text-sm font-bold tracking-wider uppercase">12 oz | NT$ 1,800</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>龍厚熟成牛排 - 高雄夢時代</title>
+  
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#178ecf",
+            "background-light": "#f6f7f8",
+            "background-dark": "#111b21",
+            "surface": "#FFFFFF",
+            "text-main": "#1A2530",
+            "muted": "#A3B5C0",
+            "accent": "#D4AF37",
+            "navy": "#1A2530",
+            "alabaster": "#FAFAFA"
+          },
+          fontFamily: {
+            "display": ["Newsreader", "serif"],
+            "heading": ["'Cormorant Garamond'", "serif"],
+            "body": ["'Jost'", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "md": "0.375rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          boxShadow: {
+            "soft": "0 8px 30px rgba(26, 37, 48, 0.08)"
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    /* Custom map greyscale filter */
+    .greyscale-map { filter: grayscale(100%) contrast(1.2) brightness(0.9); }
+    /* Underline Hover Reveal */
+    .hover-underline-reveal { position: relative; display: inline-block; text-decoration: none; }
+    .hover-underline-reveal::after {
+      content: ''; position: absolute; width: 100%; transform: scaleX(0); height: 1px; bottom: 0; left: 0;
+      background-color: #178ecf; transform-origin: bottom left; transition: transform 0.3s ease-out;
+    }
+    .hover-underline-reveal:hover::after { transform: scaleX(1); }
+  </style>
+</head>
+<body class="bg-background-light font-body text-text-main antialiased min-h-screen flex flex-col">
+
+<!-- TopNavBar -->
+<div class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+  <div class="layout-container flex h-full grow flex-col">
+    <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-4">
+      <div class="layout-content-container flex flex-col max-w-[1440px] flex-1 w-full">
+        <header class="flex items-center justify-between whitespace-nowrap px-4 py-2">
+          <div class="flex items-center gap-4 text-gray-900">
+            <div class="size-6 text-primary">
+              <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_6_319)">
+                  <path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+                </g>
+                <defs><clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath></defs>
+              </svg>
+            </div>
+            <h2 class="text-gray-900 text-xl font-bold leading-tight tracking-tight">Long Hou Steakhouse</h2>
+          </div>
+          <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+            <div class="flex items-center gap-8">
+              <a class="text-gray-700 hover:text-primary transition-colors text-sm font-medium leading-normal tracking-wide uppercase" href="#craft">品牌工藝</a>
+              <a class="text-gray-700 hover:text-primary transition-colors text-sm font-medium leading-normal tracking-wide uppercase" href="#menu">菜單</a>
+              <a class="text-gray-700 hover:text-primary transition-colors text-sm font-medium leading-normal tracking-wide uppercase" href="#contact">門市資訊</a>
+            </div>
+            <button onclick="document.getElementById('position-modal').classList.remove('hidden')" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+              <span class="truncate">立即訂位</span>
+            </button>
+          </div>
+          <div class="flex md:hidden items-center gap-4">
+            <button onclick="document.getElementById('position-modal').classList.remove('hidden')" class="bg-primary text-white text-sm font-bold px-3 py-2 rounded-lg">訂位</button>
+            <span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+          </div>
+        </header>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="flex-grow pt-[80px]">
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row h-screen w-full -mt-[80px] pt-[80px] md:pt-0">
+    <div class="w-full md:w-[40%] h-[512px] md:h-full bg-white flex flex-col justify-center px-8 md:px-16 lg:px-24 z-10">
+      <div class="max-w-md mx-auto md:mx-0 pt-10 md:pt-20">
+        <h1 class="text-5xl lg:text-6xl font-bold leading-tight text-gray-900 mb-6 tracking-tight">極致熟成，細節入魂。</h1>
+        <p class="text-lg lg:text-xl text-gray-600 mb-10 leading-relaxed font-light">在高雄夢時代，品嚐 45 天濕式熟成的頂級風味。一場精緻的味蕾盛宴即將開啟。</p>
+        <button onclick="document.getElementById('position-modal').classList.remove('hidden')" class="w-full sm:w-auto flex items-center justify-center bg-primary hover:bg-blue-600 text-white px-8 py-4 rounded-md font-bold tracking-widest uppercase text-sm transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-xl group">
+          <span class="mr-2">立即訂位</span>
+          <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+        </button>
+        <div class="mt-12 flex items-center gap-4 text-sm text-gray-500 font-light">
+          <span class="material-symbols-outlined text-gray-400" data-icon="location_on">location_on</span>
+          <span>高雄夢時代 6 樓</span>
+        </div>
+      </div>
+    </div>
+    <div class="w-full md:w-[60%] h-[512px] md:h-full relative overflow-hidden bg-gray-200 animate-pulse">
+      <div class="absolute inset-0 bg-gradient-to-br from-gray-200 to-gray-300"></div>
+      <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-YJwDLRvwNcEK5Cryf28RI05rnYoLWM4WKUBltF1EpXsDDkCFwLjymXmtcy2-utG7Qec0L3neHcloge-OyC6YfvBPF4nsd4kPAuWYsM7X0mBGcLTa4_zTe7wge-56Y-qTiWjBbfM-6OwmtoXkTGXbv6jxFYM34qS6A8f85x2yvE0W10xEtGxXm1_gUDXYPQ6Zkpyk0Fgc8t-auPlIqnaMGZudS5cVZQ_eJl4f-ZkTobY5PhL8SygDqkvN8jBRw2uFSvORbdPm0GvP');"></div>
+      <div class="absolute inset-0 bg-black/10 md:bg-black/5"></div>
+    </div>
+  </section>
+
+  <!-- Craft / Introduce Section -->
+  <section class="py-[120px] px-6 lg:px-12 max-w-[1440px] mx-auto overflow-hidden relative" id="craft">
+    <div class="text-center mb-[80px]">
+      <span class="text-primary text-[14px] uppercase tracking-[1.5px] font-medium block mb-4">品牌工藝</span>
+      <h2 class="font-heading text-[32px] md:text-[48px] text-text-main leading-tight mb-6">特色介紹</h2>
+      <p class="max-w-[720px] mx-auto text-muted text-[16px] leading-[1.6]">探索瀧厚炙燒熟成牛排夢時代旗艦店的精緻工法與招牌美味。</p>
+    </div>
+    <div class="flex flex-col gap-[64px] lg:gap-[120px]">
+      <div class="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-24 group">
+        <div class="w-full lg:w-1/2 flex flex-col gap-6">
+          <div class="flex items-center gap-4">
+            <span aria-hidden="true" class="material-symbols-outlined text-primary text-[24px]" data-icon="schedule">schedule</span>
+            <h3 class="font-heading text-[32px] text-text-main">45天濕式熟成牛排</h3>
+          </div>
+          <p class="text-text-main text-[16px] leading-[1.6] opacity-80">經歷 45 天嚴格精控的濕式熟成工法，讓牛肉的天然酵素自然轉化，造就如奶油般滑順的質地與濃郁肉香，呈現頂級食材的原始風味。</p>
+        </div>
+        <div class="w-full lg:w-1/2 relative h-[400px] lg:h-[500px] rounded shadow-soft overflow-hidden group-hover:shadow-lg transition-shadow duration-500">
+          <div class="absolute inset-[-10%] w-[120%] h-[120%] bg-cover bg-center transition-transform duration-1000 ease-out group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7o6BccM7UaRElojeOGQadKSpshKHMkZiIwNWOT-7HsTuk-SniytryVT4xUfCDwPWKgJz01bAyh3OkpxCPh5wzhcfhsz_H5dEbZhaxnnQPRFZa91OZCfj8EZvHh15F7FWHwabs91mmxGfXgKWOG5DsHTNfcOZtHW4MYB-7NRPNkJHC9yG96Bgc7Vr6bWtHuMeLdCvnWDztMrAXp_rHVPIsqqiywNGWgAyVTOeVZ47iVt7LflRvttIfgnlx4Rb3kINsgNsjskxiuVNJ');"></div>
+        </div>
+      </div>
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 group">
+        <div class="w-full lg:w-1/2 relative h-[400px] lg:h-[500px] rounded shadow-soft overflow-hidden group-hover:shadow-lg transition-shadow duration-500 order-2 lg:order-1">
+          <div class="absolute inset-[-10%] w-[120%] h-[120%] bg-cover bg-center transition-transform duration-1000 ease-out group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWlPXy4QyU4KMGmQf1hEueH3HhXK-2-wgwwWTpslhSaXsuYSn3EVkNUmFeBTvGcDDeEopg2-JaUTQO8-TZOaqcrN-0PX2FxSDa2q5j6oHcvyWGb6I9cEW8DiljWrYREStRPa1S1yaUiGXS2C3KnzMnOhuCN6ROy0KGAEGKtwhDUIfBQm9QTJzTZfKAoJGSxCXKMdaLbbfxci4twwPj8xhSiCKne5wRJOA8hjFlpZ9j8wP31sKpiIAdCB4gNmLC0spgoEqSfcxguRen');"></div>
+        </div>
+        <div class="w-full lg:w-1/2 flex flex-col gap-6 order-1 lg:order-2">
+          <div class="flex items-center gap-4">
+            <span aria-hidden="true" class="material-symbols-outlined text-primary text-[24px]" data-icon="soup_kitchen">soup_kitchen</span>
+            <h3 class="font-heading text-[32px] text-text-main">招牌牛肉羅宋湯自助吧</h3>
+          </div>
+          <p class="text-text-main text-[16px] leading-[1.6] opacity-80">品嚐排餐之餘，更能無限享用遠近馳名的招牌牛肉羅宋湯。選用優質牛肉邊角肉與大量新鮮蔬菜熬煮數小時，湯頭濃郁鮮甜，是品嚐主餐前最暖心的序曲。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="w-full max-w-7xl mx-auto px-6 py-16 lg:py-24" id="menu">
+    <div class="flex flex-col items-center mb-16">
+      <h1 class="text-4xl lg:text-[40px] font-bold text-background-dark mb-4">菜單藝廊</h1>
+      <div class="w-16 h-1 bg-primary rounded-full"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="group relative overflow-hidden rounded-lg aspect-[4/5] shadow-md hover:shadow-xl transition-shadow duration-300">
+        <div class="absolute inset-0 bg-background-dark">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo20ls9vQWFh0OVKtO35eSpnwFEYogF_Jal-shY18u6Y5NWZey38qeRA-Uw4PbdVD1vkS1GkCN2PivSyPYqyEHlLAT58pIY6X5wjv8Ml_Jn1AhuwMIToNeTJSw_9oFjfQ3niqt62TLC_n-t6OmebJVPpTfFPxAw7XSk52dcStTCmG3IJiN--sxg9Y75CA7i2ogP01qzWhmtiowhh13n7elqmONKg6NJhpGvVaBCJq_Vvj68Z2ODIA3CSSc16u1_8bK4R3r_2V5vbvK"/>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+        <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+          <h3 class="text-white text-2xl font-bold leading-tight mb-2">45 天濕式熟成夏多布里昂牛排</h3>
+          <p class="text-primary text-sm font-bold tracking-wider uppercase">16 oz | NT$ 2,400</p>
+        </div>
+      </div>
+      <div class="group relative overflow-hidden rounded-lg aspect-[4/5] shadow-md hover:shadow-xl transition-shadow duration-300">
+        <div class="absolute inset-0 bg-background-dark">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Vd9PxWaeQH1SlRnqUoxRTFdqGnAMvsXceWv2drtNE1M0pQHdbC-P3jiM9uQm05u233UUZAxGlENjM7b7VmMWv5-L_U2Cb4ui72yMkxbINcvb7XTZHDhQsnD9xK5yOX6NAAPzfSUVHfCIvAjDS9a-AJmUAq0JYyU1OKgUNBvfrv_NFP_znP4mDIaraaRa_o7RtpUY9DB9fb8gmEiX8lORzjpUTi0RcV81QWx08XV4DL9BQALnicIUla5gKn5YJ9u-zkSU-C5cS3y2"/>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+        <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+          <h3 class="text-white text-2xl font-bold leading-tight mb-2">戰斧肋眼牛排</h3>
+          <p class="text-primary text-sm font-bold tracking-wider uppercase">20 oz | NT$ 2,800</p>
+        </div>
+      </div>
+      <div class="group relative overflow-hidden rounded-lg aspect-[4/5] shadow-md hover:shadow-xl transition-shadow duration-300">
+        <div class="absolute inset-0 bg-background-dark">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLEQlHaen_k-Pnjbu3Sh6GNsSscy-PWcU84soWT72pyp17enBTjxV6zpeUQtOg2Pi8KAQbF4PbBdOGAp9t_lHjKRtPxcP4AwE9g2nE-hHrZcfghSeIlsPgpn-SZvNsU9QOKnrNgQKi8eJVzOAIOJCpeMDE7SglgKs8g6DvVyJjmWx9yf16aHEeZYbuQZjVMMbQHPradRi59oYIJILZ3uCe-W0YWr7YRfazPuBGhERblKOI0HLcFPVJnYV4MaMJRiVYOUGCedlHiWis"/>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-background-dark/30 to-transparent opacity-70 group-hover:opacity-80 transition-opacity duration-300"></div>
+        <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col justify-end">
+          <h3 class="text-white text-2xl font-bold leading-tight mb-2">招牌紐約客牛排</h3>
+          <p class="text-primary text-sm font-bold tracking-wider uppercase">12 oz | NT$ 1,800</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Position Modal -->
+<div id="position-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-gray-900/60 backdrop-blur-sm transition-opacity" role="dialog" aria-modal="true">
+  <div class="relative w-full sm:max-w-[600px] bg-white rounded-t-2xl sm:rounded-md shadow-soft transform transition-all sm:my-8 overflow-hidden flex flex-col max-h-[921px]">
+    <div class="px-6 py-5 sm:px-10 sm:py-8 border-b border-gray-100 flex items-center justify-between shrink-0">
+      <h2 class="text-2xl sm:text-3xl font-semibold text-navy tracking-tight">預約訂位</h2>
+      <button onclick="document.getElementById('position-modal').classList.add('hidden')" class="text-muted hover:text-navy transition-colors focus:outline-none rounded-full p-1 border-0" type="button">
+        <span class="material-symbols-outlined text-[28px]" data-icon="close">close</span>
+      </button>
+    </div>
+    <div class="px-6 py-6 sm:px-10 sm:py-8 overflow-y-auto">
+      <form class="space-y-6">
+        <div>
+          <label class="block text-base font-medium text-navy pb-2">日期</label>
+          <div class="relative rounded-md shadow-sm">
+            <input type="date" class="block w-full rounded-md border-muted/50 py-3 pl-4 pr-10 text-navy focus:border-primary focus:ring-primary h-14" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-base font-medium text-navy pb-2">時間</label>
+          <div class="relative rounded-md shadow-sm">
+            <select class="block w-full rounded-md border-muted/50 py-3 pl-4 pr-10 text-navy focus:border-primary focus:ring-primary appearance-none bg-white h-14">
+              <option disabled selected value="">選擇時間</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="18:30">6:30 PM</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-base font-medium text-navy pb-2">用餐人數</label>
+          <div class="flex items-center w-full sm:w-48 h-14 border border-muted/50 rounded-md overflow-hidden bg-white">
+            <button type="button" onclick="if(this.nextElementSibling.value > 1) this.nextElementSibling.value = parseInt(this.nextElementSibling.value)-1;" class="w-14 h-full flex items-center justify-center text-navy hover:bg-gray-50 border-r border-muted/50"><span class="material-symbols-outlined" data-icon="remove">remove</span></button>
+            <input type="text" readonly value="2" class="flex-1 h-full text-center border-none focus:ring-0 text-lg text-navy font-medium bg-transparent cursor-default"/>
+            <button type="button" onclick="this.previousElementSibling.value = parseInt(this.previousElementSibling.value)+1;" class="w-14 h-full flex items-center justify-center text-navy hover:bg-gray-50 border-l border-muted/50"><span class="material-symbols-outlined" data-icon="add">add</span></button>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="px-6 py-5 sm:px-10 sm:py-6 bg-white border-t border-gray-100 shrink-0">
+      <button onclick="alert('預約成功'); document.getElementById('position-modal').classList.add('hidden');" class="w-full bg-primary text-white text-lg font-medium tracking-wide py-4 px-6 rounded-md hover:bg-[#1374a8] h-14" type="button">確認預約訂位</button>
+    </div>
+  </div>
+</div>
+
+<!-- Map & Footer -->
+<footer class="bg-navy text-white relative border-t border-muted/20 mt-auto" id="contact">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start">
+      <div class="w-full order-1 lg:order-2 flex flex-col gap-6">
+        <h2 class="font-heading text-3xl sm:text-4xl text-white mb-2 lg:hidden">門市資訊與聯絡</h2>
+        <div class="w-full h-[350px] bg-muted/20 rounded-lg overflow-hidden shadow-soft relative group">
+          <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.4243685375376!2d120.30438691500412!3d22.59596858517079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e037ac58406f5%3A0x6fb87ae88972e3cc!2sDream%20Mall!5e0!3m2!1sen!2stw!4v1689269784381!5m2!1sen!2stw" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="w-full order-2 lg:order-1 flex flex-col justify-center h-full">
+        <h2 class="font-heading text-3xl sm:text-4xl text-white mb-8 hidden lg:block">門市資訊與聯絡</h2>
+        <div class="space-y-8">
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-muted mt-1">map</span>
+            <div>
+              <h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">門市地址</h3>
+              <p class="font-display text-lg sm:text-xl text-alabaster leading-relaxed">高雄市前鎮區中華五路789號(夢時代購物中心)</p>
+            </div>
+          </div>
+          <div class="h-px w-full bg-muted/20"></div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-muted mt-1">schedule</span>
+            <div>
+              <h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">營業時間</h3>
+              <p class="font-display text-lg text-alabaster">週一至週日<br/>11:00 - 22:00</p>
+            </div>
+          </div>
+          <div class="h-px w-full bg-muted/20"></div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-muted mt-1">call</span>
+            <div>
+              <h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">預約專線</h3>
+              <a class="font-display text-xl sm:text-2xl text-white hover-underline-reveal inline-block pb-1" href="tel:+88671234567">+886 7 123 4567</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-muted/10 bg-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-4">
+        <span class="font-heading text-xl text-white">Long Hou Steakhouse</span>
+        <span class="text-muted/50 hidden md:inline">|</span>
+        <p class="text-muted text-sm font-body">© 2026 龍厚熟成牛排。保留所有權利。</p>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center gap-6 sm:gap-12 w-full md:w-auto">
+        <nav class="flex gap-6 text-sm font-body tracking-wide">
+          <a class="text-muted hover:text-primary transition-colors" href="#">隱私權政策</a>
+          <a class="text-muted hover:text-primary transition-colors" href="#">使用條款</a>
+          <a class="text-muted hover:text-primary transition-colors" href="#">人才招募</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

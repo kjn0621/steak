@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>瀧厚炙燒熟成牛排 - 門市資訊與聯絡</title>
+<!-- Google Fonts: Newsreader and Jost -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Jost:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#178ecf",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111b21",
+                        // PRD specific colors for reference, mapping to Tailwind config
+                        "navy": "#1A2530",
+                        "muted": "#A3B5C0",
+                        "accent": "#D4AF37",
+                        "alabaster": "#FAFAFA"
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "heading": ["'Cormorant Garamond'", "serif"],
+                        "body": ["Jost", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom map greyscale filter to match premium aesthetic */
+        .greyscale-map {
+            filter: grayscale(100%) contrast(1.2) brightness(0.9);
+        }
+
+        /* Underline Hover Reveal Animation */
+        .hover-underline-reveal {
+            position: relative;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .hover-underline-reveal::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #178ecf;
+            transform-origin: bottom left;
+            transition: transform 0.3s ease-out;
+        }
+        .hover-underline-reveal:hover::after {
+            transform: scaleX(1);
+        }
+        
+        /* Smooth transitions */
+        .transition-colors {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 300ms;
+        }
+    </style>
+</head>
+<body class="bg-background-light antialiased font-body flex flex-col min-h-screen">
+<!-- Spacer to push footer to bottom for standalone view -->
+<div class="flex-grow"></div>
+<!-- Location & Footer Section -->
+<footer class="bg-navy text-white relative border-t border-muted/20">
+<!-- Main Content Area -->
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start">
+<!-- Left Column: Map (Top on Mobile) -->
+<div class="w-full order-1 lg:order-2 flex flex-col gap-6">
+<h2 class="font-heading text-3xl sm:text-4xl text-white mb-2 lg:hidden">門市資訊與聯絡</h2>
+<!-- Map Container -->
+<div class="w-full h-[350px] bg-muted/20 rounded-lg overflow-hidden shadow-soft relative group">
+<!-- Simulated Embedded Map -->
+<div class="absolute inset-0 w-full h-full bg-center bg-cover bg-no-repeat greyscale-map" data-alt="A top-down satellite view or stylized map graphic depicting an urban city layout, presented in a monochromatic, high-contrast greyscale tone. The mood is precise and modern, aligning with a premium minimalist aesthetic. Subtle light mode highlights emphasize the street grids, contrasting deeply with solid dark blocks representing buildings." data-location="Kaohsiung, Taiwan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABP1pkK57278ADXNC5lKiepyL0UGBHXULXIpQ4stzMXp0IlL1-FBAiJuzUXZFJaLbQVf8T6de7RlSNNJxrO17HThc4Yu7nfPzH_EXYVAMASGBZZHJQn52h3Kb8L4HubRjvl_kEqvQQkdpzaPk87qoU3qThMOKUDINm1ri3JPGGd74sMiYejMSXi5cdtnHL37CV9TOaw0rKaxAc0yXa9z24IVRueq_D9EdixioXC-fnWJssw1jn_uMcAqgYIz6PAI6Gcj7OlD7iYqsa");'>
+</div>
+<!-- Map Pin Overlay (Simulated) -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-4xl drop-shadow-md" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="bg-white/90 backdrop-blur-sm text-navy text-xs font-medium px-3 py-1 rounded shadow-sm mt-2 font-body tracking-wide uppercase">夢時代 6 樓</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Details (Bottom on Mobile) -->
+<div class="w-full order-2 lg:order-1 flex flex-col justify-center h-full">
+<h2 class="font-heading text-3xl sm:text-4xl text-white mb-8 hidden lg:block">門市資訊與聯絡</h2>
+<div class="space-y-8">
+<!-- Address Block -->
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-muted mt-1" style="font-variation-settings: 'FILL' 0;">map</span>
+<div>
+<h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">門市地址</h3>
+<p class="font-display text-lg sm:text-xl text-alabaster leading-relaxed">週一至週日<br/>11:00 - 22:00</p>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-px w-full bg-muted/20"></div>
+<!-- Hours Block -->
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-muted mt-1" style="font-variation-settings: 'FILL' 0;">schedule</span>
+<div>
+<h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">營業時間</h3>
+<p class="font-display text-lg text-alabaster">週一至週日<br/>11:00 - 22:00</p>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-px w-full bg-muted/20"></div>
+<!-- Contact Block -->
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-muted mt-1" style="font-variation-settings: 'FILL' 0;">call</span>
+<div>
+<h3 class="text-xs uppercase tracking-[1px] text-muted mb-2 font-medium">預約專線</h3>
+<a class="font-display text-xl sm:text-2xl text-white hover-underline-reveal inline-block pb-1" href="tel:+88671234567">
+                                    +886 7 123 4567
+                                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Bottom Bar -->
+<div class="border-t border-muted/10 bg-navy">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<!-- Copyright & Logo mark -->
+<div class="flex items-center gap-4">
+<span class="font-heading text-xl text-white">Long Hou</span>
+<span class="text-muted/50 hidden md:inline">|</span>
+<p class="text-muted text-sm font-body">© 2023 瀧厚炙燒熟成牛排。保留所有權利。</p>
+</div>
+<!-- Footer Links & Socials -->
+<div class="flex flex-col sm:flex-row items-center gap-6 sm:gap-12 w-full md:w-auto">
+<!-- Links -->
+<nav class="flex gap-6 text-sm font-body tracking-wide">
+<a class="text-muted hover:text-primary transition-colors" href="#">隱私權政策</a>
+<a class="text-muted hover:text-primary transition-colors" href="#">使用條款</a>
+<a class="text-muted hover:text-primary transition-colors" href="#">人才招募</a>
+</nav>
+<!-- Shared Components: Social Icons (Strictly applied structure) -->
+<div class="flex items-center gap-4">
+<!-- Instagram -->
+<a aria-label="Instagram" class="group flex items-center justify-center w-10 h-10 rounded-full border border-muted/30 hover:border-primary hover:bg-primary/10 transition-colors" href="#">
+<span class="text-muted group-hover:text-primary transition-colors flex items-center justify-center">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path>
+</svg>
+</span>
+</a>
+<!-- Facebook -->
+<a aria-label="Facebook" class="group flex items-center justify-center w-10 h-10 rounded-full border border-muted/30 hover:border-primary hover:bg-primary/10 transition-colors" href="#">
+<span class="text-muted group-hover:text-primary transition-colors flex items-center justify-center">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path>
+</svg>
+</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
